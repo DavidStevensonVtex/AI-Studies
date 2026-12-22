@@ -35,16 +35,52 @@ Ask a question about the repository. For example:
 
 Copilot prompt
 
-- I'm new to github/docs. How is this repository organized,
-  and where should I start to understand how the site is built?
+```
+I'm new to github/docs. How is this repository organized,
+and where should I start to understand how the site is built?
+```
 
 Copilot prompt
 
-- In /package.json, which scripts look relevant for validating
-  a change, and what command does each run?
+```
+In /package.json, which scripts look relevant for validating
+a change, and what command does each run?
+```
 
 To create a prompt from the above examples, select Copy, and paste it into the prompt box. Then press Enter to send the prompt.
 
 Copilot's answer appears in the conversation. Ask a focused question about a file, feature, or error to get a more useful answer.
 
 Ask a follow-up question by typing it in the same prompt box and pressing Enter. The conversation gives Copilot context for your next question.
+
+## Task 2: Request and review a code change
+
+1. Start a session with Copilot, from your Copilot home page.
+
+2. In a repository where you have write access, use the Chat session scope picker and select the repository under Work in a repository.
+
+3. Request a code change. State the result you want and any relevant file or behavior. For example, copy and send this prompt:
+
+Copilot prompt
+
+```
+Add a small ASCII art image to the top of the README file.
+```
+
+Paste the prompt into the prompt box and press Enter to send it. Copilot works on the task in the background.
+
+Important
+
+Review all Copilot requests for permissions or action, before allowing changes.
+
+4. As Copilot works on the request, you can continue to interact with the session. You can also expand each of the steps Copilot takes in the session log to see the work performed and tools used.
+
+5. When Copilot finishes, it will display the changes above the prompt box, and present an option to create a pull request.
+
+6. Click Changes to view the proposed changes.
+
+7. To make further changes, type a follow-up request in the same prompt box and press Enter. The session retains the context from your earlier prompts.
+
+8. Click Create pull request, then click the View PR link to view your changes.
+
+Proceed to Task 3 to continue your session in GitHub Mobile.
